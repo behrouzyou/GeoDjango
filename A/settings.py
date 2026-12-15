@@ -92,7 +92,7 @@ INSTALLED_APPS = [
     # Third-party
     "rest_framework",
     "django_filters",
-  
+    'django_cleanup.apps.CleanupConfig',
     "corsheaders",
     "rest_framework_simplejwt.token_blacklist",
     'storages',
@@ -198,7 +198,7 @@ WSGI_APPLICATION = "A.wsgi.application"
 DATABASES = {
     "default": {
         "ENGINE": config(
-            "PGDB_ENGINE",
+            "PSGIS_ENGINE",
             default="django.db.backends.postgresql",
         ),
         "NAME": config("PGDB_NAME", default="gdal"),
