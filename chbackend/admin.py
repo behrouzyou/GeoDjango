@@ -7,9 +7,9 @@ admin.site.register(Category)
 class CustomGeoAdmin(admin.GISModelAdmin):
     gis_widget_kwargs ={  # noqa: RUF012
         'attrs':{
-            'default_zoom':10,
-            'default_lat':40.7128,  
-            'default_lon':-74.006,
+            'default_zoom':4,
+            'default_lat':34.2022718,  
+            'default_lon':51.623985,
             'zoom_control':True,
             
         }

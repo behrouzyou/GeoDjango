@@ -91,6 +91,7 @@ INSTALLED_APPS = [
  
     # Third-party
     "rest_framework",
+    "rest_framework_gis",
     "django_filters",
     'django_cleanup.apps.CleanupConfig',
     "corsheaders",
@@ -324,6 +325,15 @@ REST_FRAMEWORK = {
     "DEFAULT_FILTER_BACKENDS": [
         "django_filters.rest_framework.DjangoFilterBackend",
     ],
+    "DEFAULT_THROTTING_CLASSES": [
+        "rest_framework.throttling.AnonRateThrottle",
+        "rest_framework.throttling.UserRateThrottle",],
+    "DEFAULT_THROTTLE_RATE":{
+        "anon": "1000/day",
+         "user": "1000/day",}
+
+
+
 }
 
 
