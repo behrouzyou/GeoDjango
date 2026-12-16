@@ -14,7 +14,7 @@ class Category(models.Model):
         ordering = ['category_name']
     def __str__(self):
         return self.category_name
-
+    
 class Place(models.Model):
     category = models.ForeignKey(Category, on_delete=models.CASCADE)
     place_name = models.CharField(max_length=100)

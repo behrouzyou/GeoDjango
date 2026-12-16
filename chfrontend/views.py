@@ -1,3 +1,5 @@
 from django.shortcuts import render
 
-# Create your views here.
+def placeListMap(request):
+    return render(request, 'chfrontend/place_base.html')
+
